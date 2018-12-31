@@ -50,4 +50,14 @@ Github is a hosting service for Git repositories (https://github.com/). It allow
 
 Information about how to use Github with Git can be found here: http://rogerdudler.github.io/git-guide/ and here: https://guides.github.com/activities/hello-world/#commit
 
+##Sphinx
+
+We use Python's Sphinx module to help create documentation. The module allows users to save a series of restructured text files explaining the project to users and contributors. Restructured text is similar to HTML markup but is a little bit quicker to write. The module converts the files to full HTML - the html version is hosted on ReadTheDocs.
+
+The official site is here:
+
+http://www.sphinx-doc.org/en/master/index.html
+
+A great tutorial with hints and tips is here: https://media.readthedocs.org/pdf/brandons-sphinx-tutorial/latest/brandons-sphinx-tutorial.pdf
+
 We intend to create a more specific guide as to how to use Github.
